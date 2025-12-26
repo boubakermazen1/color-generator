@@ -1,0 +1,58 @@
+/* Navbar title */
+.container-fluid {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  /* Gradient text */
+  background: linear-gradient(
+    270deg,
+    #ff0000,
+    #ff9900,
+    #ffff00,
+    #00ff00,
+    #00ffff,
+    #0000ff,
+    #9900ff,
+    #ff00ff
+  );
+  background-size: 400% 400%;
+
+  /* Make gradient visible on text */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  /* Animation */
+  animation: colorShift 6s ease infinite, glow 2s ease-in-out infinite alternate;
+
+  cursor: pointer;
+}
+
+/* Gradient movement */
+@keyframes colorShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Glow effect */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px rgba(255,255,255,0.3);
+  }
+  to {
+    text-shadow: 
+      0 0 10px rgba(255,255,255,0.6),
+      0 0 20px rgba(255,255,255,0.4);
+  }
+}
+
+
+#colorbox {
+    height: 300px;
+    width: 300px;
+    border: 10px solid rgba(0, 0, 0, 0.377);
+    border-radius: 20px;
+}
